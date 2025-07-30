@@ -2,6 +2,10 @@
 
 [![smithery badge](https://smithery.ai/badge/@mauricio-cantu/brasil-api-mcp-server)](https://smithery.ai/server/@mauricio-cantu/brasil-api-mcp-server)
 
+<a href="https://glama.ai/mcp/servers/@mauricio-cantu/brasil-api-mcp-server">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@mauricio-cantu/brasil-api-mcp-server/badge" alt="brasil-api-mcp-server MCP server" />
+</a>
+
 Query a variety of data from Brasil resources seamlessly. Access information on postal codes, area codes, banks, holidays, taxes, and more through a unified interface. Enhance your AI agents and applications with rich and updated data from [BrasilAPI](https://github.com/BrasilAPI/BrasilAPI) effortlessly.
 
 Check the complete and official documentation from BrasilAPI [here](https://brasilapi.com.br/docs).
