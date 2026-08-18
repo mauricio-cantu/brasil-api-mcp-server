@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/mauricio-cantu-brasil-api-mcp-server-badge.png)](https://mseep.ai/app/mauricio-cantu-brasil-api-mcp-server)
+
 # BrasilAPI MCP Server
 
 [![smithery badge](https://smithery.ai/badge/@mauricio-cantu/brasil-api-mcp-server)](https://smithery.ai/server/@mauricio-cantu/brasil-api-mcp-server)
